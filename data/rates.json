@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 19:55 UTC",
+ "updated": "2026-12-13 08:21 UTC",
  "official": {
   "DZD": {
    "buy": 1.0,
@@ -77,8 +77,8 @@
    "source": "open.er-api (référence)"
   },
   "BHD": {
-   "buy": 369.96,
-   "sell": 369.96,
+   "buy": 370.1,
+   "sell": 370.1,
    "source": "open.er-api (référence)"
   },
   "BIF": {
@@ -87,8 +87,8 @@
    "source": "open.er-api (référence)"
   },
   "BMD": {
-   "buy": 139.12,
-   "sell": 139.12,
+   "buy": 139.14,
+   "sell": 139.14,
    "source": "open.er-api (référence)"
   },
   "BND": {
@@ -107,8 +107,8 @@
    "source": "open.er-api (référence)"
   },
   "BSD": {
-   "buy": 139.12,
-   "sell": 139.12,
+   "buy": 139.14,
+   "sell": 139.14,
    "source": "open.er-api (référence)"
   },
   "BTN": {
@@ -162,8 +162,8 @@
    "source": "open.er-api (référence)"
   },
   "CNY": {
-   "buy": 20.79,
-   "sell": 20.79,
+   "buy": 20.78,
+   "sell": 20.78,
    "source": "open.er-api (référence)"
   },
   "COP": {
@@ -547,8 +547,8 @@
    "source": "open.er-api (référence)"
   },
   "PAB": {
-   "buy": 139.12,
-   "sell": 139.12,
+   "buy": 139.14,
+   "sell": 139.14,
    "source": "open.er-api (référence)"
   },
   "PEN": {
