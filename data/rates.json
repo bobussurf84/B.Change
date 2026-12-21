@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 21:49 UTC",
+ "updated": "2026-12-21 00:51 UTC",
  "official": {
   "DZD": {
    "buy": 1.0,
@@ -7,8 +7,8 @@
    "source": "open.er-api (référence)"
   },
   "AED": {
-   "buy": 38.1,
-   "sell": 38.1,
+   "buy": 38.2,
+   "sell": 38.2,
    "source": "open.er-api (référence)"
   },
   "AFN": {
@@ -27,8 +27,8 @@
    "source": "open.er-api (référence)"
   },
   "ANG": {
-   "buy": 78.17,
-   "sell": 78.17,
+   "buy": 78.38,
+   "sell": 78.38,
    "source": "open.er-api (référence)"
   },
   "AOA": {
@@ -42,28 +42,28 @@
    "source": "open.er-api (référence)"
   },
   "AUD": {
-   "buy": 89.87,
-   "sell": 89.87,
+   "buy": 90.71,
+   "sell": 90.71,
    "source": "open.er-api (référence)"
   },
   "AWG": {
-   "buy": 78.17,
-   "sell": 78.17,
+   "buy": 78.38,
+   "sell": 78.38,
    "source": "open.er-api (référence)"
   },
   "AZN": {
-   "buy": 82.42,
-   "sell": 82.42,
+   "buy": 82.39,
+   "sell": 82.39,
    "source": "open.er-api (référence)"
   },
   "BAM": {
-   "buy": 76.52,
-   "sell": 76.52,
+   "buy": 76.69,
+   "sell": 76.69,
    "source": "open.er-api (référence)"
   },
   "BBD": {
-   "buy": 69.97,
-   "sell": 69.97,
+   "buy": 70.15,
+   "sell": 70.15,
    "source": "open.er-api (référence)"
   },
   "BDT": {
@@ -72,13 +72,13 @@
    "source": "open.er-api (référence)"
   },
   "BGN": {
-   "buy": 76.52,
-   "sell": 76.52,
+   "buy": 76.69,
+   "sell": 76.69,
    "source": "open.er-api (référence)"
   },
   "BHD": {
-   "buy": 372.16,
-   "sell": 372.16,
+   "buy": 373.13,
+   "sell": 373.13,
    "source": "open.er-api (référence)"
   },
   "BIF": {
@@ -87,28 +87,28 @@
    "source": "open.er-api (référence)"
   },
   "BMD": {
-   "buy": 139.94,
-   "sell": 139.94,
+   "buy": 140.29,
+   "sell": 140.29,
    "source": "open.er-api (référence)"
   },
   "BND": {
-   "buy": 107.42,
-   "sell": 107.42,
+   "buy": 107.76,
+   "sell": 107.76,
    "source": "open.er-api (référence)"
   },
   "BOB": {
-   "buy": 11.86,
-   "sell": 11.86,
+   "buy": 11.87,
+   "sell": 11.87,
    "source": "open.er-api (référence)"
   },
   "BRL": {
-   "buy": 24.37,
-   "sell": 24.37,
+   "buy": 24.72,
+   "sell": 24.72,
    "source": "open.er-api (référence)"
   },
   "BSD": {
-   "buy": 139.94,
-   "sell": 139.94,
+   "buy": 140.29,
+   "sell": 140.29,
    "source": "open.er-api (référence)"
   },
   "BTN": {
@@ -117,23 +117,23 @@
    "source": "open.er-api (référence)"
   },
   "BWP": {
-   "buy": 9.75,
-   "sell": 9.75,
+   "buy": 9.74,
+   "sell": 9.74,
    "source": "open.er-api (référence)"
   },
   "BYN": {
-   "buy": 46.13,
-   "sell": 46.13,
+   "buy": 45.97,
+   "sell": 45.97,
    "source": "open.er-api (référence)"
   },
   "BZD": {
-   "buy": 69.97,
-   "sell": 69.97,
+   "buy": 70.15,
+   "sell": 70.15,
    "source": "open.er-api (référence)"
   },
   "CAD": {
-   "buy": 96.84,
-   "sell": 96.84,
+   "buy": 97.22,
+   "sell": 97.22,
    "source": "open.er-api (référence)"
   },
   "CDF": {
@@ -142,8 +142,8 @@
    "source": "open.er-api (référence)"
   },
   "CHF": {
-   "buy": 160.72,
-   "sell": 160.72,
+   "buy": 161.55,
+   "sell": 161.55,
    "source": "open.er-api (référence)"
   },
   "CLF": {
@@ -157,13 +157,13 @@
    "source": "open.er-api (référence)"
   },
   "CNH": {
-   "buy": 20.85,
-   "sell": 20.85,
+   "buy": 20.93,
+   "sell": 20.93,
    "source": "open.er-api (référence)"
   },
   "CNY": {
-   "buy": 20.84,
-   "sell": 20.84,
+   "buy": 20.91,
+   "sell": 20.91,
    "source": "open.er-api (référence)"
   },
   "COP": {
@@ -177,8 +177,8 @@
    "source": "open.er-api (référence)"
   },
   "CUP": {
-   "buy": 5.83,
-   "sell": 5.83,
+   "buy": 5.85,
+   "sell": 5.85,
    "source": "open.er-api (référence)"
   },
   "CVE": {
@@ -187,8 +187,8 @@
    "source": "open.er-api (référence)"
   },
   "CZK": {
-   "buy": 6.11,
-   "sell": 6.11,
+   "buy": 6.12,
+   "sell": 6.12,
    "source": "open.er-api (référence)"
   },
   "DJF": {
@@ -197,13 +197,13 @@
    "source": "open.er-api (référence)"
   },
   "DKK": {
-   "buy": 20.02,
-   "sell": 20.02,
+   "buy": 20.07,
+   "sell": 20.07,
    "source": "open.er-api (référence)"
   },
   "DOP": {
-   "buy": 2.27,
-   "sell": 2.27,
+   "buy": 2.28,
+   "sell": 2.28,
    "source": "open.er-api (référence)"
   },
   "EGP": {
@@ -212,58 +212,58 @@
    "source": "open.er-api (référence)"
   },
   "ERN": {
-   "buy": 9.33,
-   "sell": 9.33,
+   "buy": 9.35,
+   "sell": 9.35,
    "source": "open.er-api (référence)"
   },
   "ETB": {
-   "buy": 0.86,
-   "sell": 0.86,
+   "buy": 0.87,
+   "sell": 0.87,
    "source": "open.er-api (référence)"
   },
   "EUR": {
-   "buy": 149.66,
-   "sell": 149.66,
+   "buy": 149.99,
+   "sell": 149.99,
    "source": "open.er-api (référence)"
   },
   "FJD": {
-   "buy": 59.93,
-   "sell": 59.93,
+   "buy": 59.66,
+   "sell": 59.66,
    "source": "open.er-api (référence)"
   },
   "FKP": {
-   "buy": 178.73,
-   "sell": 178.73,
+   "buy": 179.4,
+   "sell": 179.4,
    "source": "open.er-api (référence)"
   },
   "FOK": {
-   "buy": 20.02,
-   "sell": 20.02,
+   "buy": 20.07,
+   "sell": 20.07,
    "source": "open.er-api (référence)"
   },
   "GBP": {
-   "buy": 178.73,
-   "sell": 178.73,
+   "buy": 179.4,
+   "sell": 179.4,
    "source": "open.er-api (référence)"
   },
   "GEL": {
-   "buy": 54.1,
-   "sell": 54.1,
+   "buy": 54.12,
+   "sell": 54.12,
    "source": "open.er-api (référence)"
   },
   "GGP": {
-   "buy": 178.73,
-   "sell": 178.73,
+   "buy": 179.4,
+   "sell": 179.4,
    "source": "open.er-api (référence)"
   },
   "GHS": {
-   "buy": 11.7,
-   "sell": 11.7,
+   "buy": 11.81,
+   "sell": 11.81,
    "source": "open.er-api (référence)"
   },
   "GIP": {
-   "buy": 178.73,
-   "sell": 178.73,
+   "buy": 179.4,
+   "sell": 179.4,
    "source": "open.er-api (référence)"
   },
   "GMD": {
@@ -287,8 +287,8 @@
    "source": "open.er-api (référence)"
   },
   "HKD": {
-   "buy": 17.87,
-   "sell": 17.87,
+   "buy": 17.9,
+   "sell": 17.9,
    "source": "open.er-api (référence)"
   },
   "HNL": {
@@ -297,8 +297,8 @@
    "source": "open.er-api (référence)"
   },
   "HRK": {
-   "buy": 19.86,
-   "sell": 19.86,
+   "buy": 19.91,
+   "sell": 19.91,
    "source": "open.er-api (référence)"
   },
   "HTG": {
@@ -317,13 +317,13 @@
    "source": "open.er-api (référence)"
   },
   "ILS": {
-   "buy": 41.53,
-   "sell": 41.53,
+   "buy": 42.32,
+   "sell": 42.32,
    "source": "open.er-api (référence)"
   },
   "IMP": {
-   "buy": 178.73,
-   "sell": 178.73,
+   "buy": 179.4,
+   "sell": 179.4,
    "source": "open.er-api (référence)"
   },
   "INR": {
@@ -347,8 +347,8 @@
    "source": "open.er-api (référence)"
   },
   "JEP": {
-   "buy": 178.73,
-   "sell": 178.73,
+   "buy": 179.4,
+   "sell": 179.4,
    "source": "open.er-api (référence)"
   },
   "JMD": {
@@ -357,8 +357,8 @@
    "source": "open.er-api (référence)"
   },
   "JOD": {
-   "buy": 197.36,
-   "sell": 197.36,
+   "buy": 197.86,
+   "sell": 197.86,
    "source": "open.er-api (référence)"
   },
   "JPY": {
@@ -367,8 +367,8 @@
    "source": "open.er-api (référence)"
   },
   "KES": {
-   "buy": 1.08,
-   "sell": 1.08,
+   "buy": 1.07,
+   "sell": 1.07,
    "source": "open.er-api (référence)"
   },
   "KGS": {
@@ -382,8 +382,8 @@
    "source": "open.er-api (référence)"
   },
   "KID": {
-   "buy": 89.87,
-   "sell": 89.87,
+   "buy": 90.71,
+   "sell": 90.71,
    "source": "open.er-api (référence)"
   },
   "KMF": {
@@ -397,13 +397,13 @@
    "source": "open.er-api (référence)"
   },
   "KWD": {
-   "buy": 450.86,
-   "sell": 450.86,
+   "buy": 449.84,
+   "sell": 449.84,
    "source": "open.er-api (référence)"
   },
   "KYD": {
-   "buy": 167.93,
-   "sell": 167.93,
+   "buy": 168.35,
+   "sell": 168.35,
    "source": "open.er-api (référence)"
   },
   "KZT": {
@@ -432,23 +432,23 @@
    "source": "open.er-api (référence)"
   },
   "LSL": {
-   "buy": 7.91,
-   "sell": 7.91,
+   "buy": 7.92,
+   "sell": 7.92,
    "source": "open.er-api (référence)"
   },
   "LYD": {
-   "buy": 21.43,
-   "sell": 21.43,
+   "buy": 21.48,
+   "sell": 21.48,
    "source": "open.er-api (référence)"
   },
   "MAD": {
-   "buy": 13.58,
-   "sell": 13.58,
+   "buy": 13.55,
+   "sell": 13.55,
    "source": "open.er-api (référence)"
   },
   "MDL": {
-   "buy": 7.52,
-   "sell": 7.52,
+   "buy": 7.51,
+   "sell": 7.51,
    "source": "open.er-api (référence)"
   },
   "MGA": {
@@ -472,8 +472,8 @@
    "source": "open.er-api (référence)"
   },
   "MOP": {
-   "buy": 17.35,
-   "sell": 17.35,
+   "buy": 17.38,
+   "sell": 17.38,
    "source": "open.er-api (référence)"
   },
   "MRU": {
@@ -482,8 +482,8 @@
    "source": "open.er-api (référence)"
   },
   "MUR": {
-   "buy": 2.98,
-   "sell": 2.98,
+   "buy": 2.96,
+   "sell": 2.96,
    "source": "open.er-api (référence)"
   },
   "MVR": {
@@ -497,23 +497,23 @@
    "source": "open.er-api (référence)"
   },
   "MXN": {
-   "buy": 7.02,
-   "sell": 7.02,
+   "buy": 7.0,
+   "sell": 7.0,
    "source": "open.er-api (référence)"
   },
   "MYR": {
-   "buy": 33.44,
-   "sell": 33.44,
+   "buy": 33.52,
+   "sell": 33.52,
    "source": "open.er-api (référence)"
   },
   "MZN": {
-   "buy": 2.19,
-   "sell": 2.19,
+   "buy": 2.2,
+   "sell": 2.2,
    "source": "open.er-api (référence)"
   },
   "NAD": {
-   "buy": 7.91,
-   "sell": 7.91,
+   "buy": 7.92,
+   "sell": 7.92,
    "source": "open.er-api (référence)"
   },
   "NGN": {
@@ -527,8 +527,8 @@
    "source": "open.er-api (référence)"
   },
   "NOK": {
-   "buy": 13.87,
-   "sell": 13.87,
+   "buy": 14.04,
+   "sell": 14.04,
    "source": "open.er-api (référence)"
   },
   "NPR": {
@@ -537,33 +537,33 @@
    "source": "open.er-api (référence)"
   },
   "NZD": {
-   "buy": 74.55,
-   "sell": 74.55,
+   "buy": 75.1,
+   "sell": 75.1,
    "source": "open.er-api (référence)"
   },
   "OMR": {
-   "buy": 363.9,
-   "sell": 363.9,
+   "buy": 364.83,
+   "sell": 364.83,
    "source": "open.er-api (référence)"
   },
   "PAB": {
-   "buy": 139.94,
-   "sell": 139.94,
+   "buy": 140.29,
+   "sell": 140.29,
    "source": "open.er-api (référence)"
   },
   "PEN": {
-   "buy": 40.33,
-   "sell": 40.33,
+   "buy": 40.34,
+   "sell": 40.34,
    "source": "open.er-api (référence)"
   },
   "PGK": {
-   "buy": 31.0,
-   "sell": 31.0,
+   "buy": 30.73,
+   "sell": 30.73,
    "source": "open.er-api (référence)"
   },
   "PHP": {
-   "buy": 2.18,
-   "sell": 2.18,
+   "buy": 2.19,
+   "sell": 2.19,
    "source": "open.er-api (référence)"
   },
   "PKR": {
@@ -572,8 +572,8 @@
    "source": "open.er-api (référence)"
   },
   "PLN": {
-   "buy": 33.54,
-   "sell": 33.54,
+   "buy": 33.81,
+   "sell": 33.81,
    "source": "open.er-api (référence)"
   },
   "PYG": {
@@ -582,13 +582,13 @@
    "source": "open.er-api (référence)"
   },
   "QAR": {
-   "buy": 38.44,
-   "sell": 38.44,
+   "buy": 38.54,
+   "sell": 38.54,
    "source": "open.er-api (référence)"
   },
   "RON": {
-   "buy": 27.98,
-   "sell": 27.98,
+   "buy": 28.04,
+   "sell": 28.04,
    "source": "open.er-api (référence)"
   },
   "RSD": {
@@ -607,38 +607,38 @@
    "source": "open.er-api (référence)"
   },
   "SAR": {
-   "buy": 37.32,
-   "sell": 37.32,
+   "buy": 37.41,
+   "sell": 37.41,
    "source": "open.er-api (référence)"
   },
   "SBD": {
-   "buy": 17.13,
-   "sell": 17.13,
+   "buy": 17.0,
+   "sell": 17.0,
    "source": "open.er-api (référence)"
   },
   "SCR": {
-   "buy": 9.79,
-   "sell": 9.79,
+   "buy": 9.6,
+   "sell": 9.6,
    "source": "open.er-api (référence)"
   },
   "SDG": {
-   "buy": 0.27,
-   "sell": 0.27,
+   "buy": 0.31,
+   "sell": 0.31,
    "source": "open.er-api (référence)"
   },
   "SEK": {
-   "buy": 13.18,
-   "sell": 13.18,
+   "buy": 13.31,
+   "sell": 13.31,
    "source": "open.er-api (référence)"
   },
   "SGD": {
-   "buy": 107.42,
-   "sell": 107.42,
+   "buy": 107.76,
+   "sell": 107.76,
    "source": "open.er-api (référence)"
   },
   "SHP": {
-   "buy": 178.73,
-   "sell": 178.73,
+   "buy": 179.4,
+   "sell": 179.4,
    "source": "open.er-api (référence)"
   },
   "SLE": {
@@ -667,8 +667,8 @@
    "source": "open.er-api (référence)"
   },
   "STN": {
-   "buy": 6.11,
-   "sell": 6.11,
+   "buy": 6.12,
+   "sell": 6.12,
    "source": "open.er-api (référence)"
   },
   "SYP": {
@@ -677,13 +677,13 @@
    "source": "open.er-api (référence)"
   },
   "SZL": {
-   "buy": 7.91,
-   "sell": 7.91,
+   "buy": 7.92,
+   "sell": 7.92,
    "source": "open.er-api (référence)"
   },
   "THB": {
-   "buy": 4.11,
-   "sell": 4.11,
+   "buy": 4.1,
+   "sell": 4.1,
    "source": "open.er-api (référence)"
   },
   "TJS": {
@@ -697,13 +697,13 @@
    "source": "open.er-api (référence)"
   },
   "TND": {
-   "buy": 44.97,
-   "sell": 44.97,
+   "buy": 44.94,
+   "sell": 44.94,
    "source": "open.er-api (référence)"
   },
   "TOP": {
-   "buy": 56.82,
-   "sell": 56.82,
+   "buy": 57.96,
+   "sell": 57.96,
    "source": "open.er-api (référence)"
   },
   "TRY": {
@@ -712,18 +712,18 @@
    "source": "open.er-api (référence)"
   },
   "TTD": {
-   "buy": 20.65,
-   "sell": 20.65,
+   "buy": 20.63,
+   "sell": 20.63,
    "source": "open.er-api (référence)"
   },
   "TVD": {
-   "buy": 89.87,
-   "sell": 89.87,
+   "buy": 90.71,
+   "sell": 90.71,
    "source": "open.er-api (référence)"
   },
   "TWD": {
-   "buy": 4.24,
-   "sell": 4.24,
+   "buy": 4.23,
+   "sell": 4.23,
    "source": "open.er-api (référence)"
   },
   "TZS": {
@@ -732,8 +732,8 @@
    "source": "open.er-api (référence)"
   },
   "UAH": {
-   "buy": 3.09,
-   "sell": 3.09,
+   "buy": 3.1,
+   "sell": 3.1,
    "source": "open.er-api (référence)"
   },
   "UGX": {
@@ -742,8 +742,8 @@
    "source": "open.er-api (référence)"
   },
   "USD": {
-   "buy": 139.94,
-   "sell": 139.94,
+   "buy": 140.29,
+   "sell": 140.29,
    "source": "open.er-api (référence)"
   },
   "UYU": {
@@ -767,13 +767,13 @@
    "source": "open.er-api (référence)"
   },
   "VUV": {
-   "buy": 1.14,
-   "sell": 1.14,
+   "buy": 1.13,
+   "sell": 1.13,
    "source": "open.er-api (référence)"
   },
   "WST": {
-   "buy": 49.15,
-   "sell": 49.15,
+   "buy": 49.06,
+   "sell": 49.06,
    "source": "open.er-api (référence)"
   },
   "XAF": {
@@ -782,18 +782,18 @@
    "source": "open.er-api (référence)"
   },
   "XCD": {
-   "buy": 51.83,
-   "sell": 51.83,
+   "buy": 51.96,
+   "sell": 51.96,
    "source": "open.er-api (référence)"
   },
   "XCG": {
-   "buy": 78.17,
-   "sell": 78.17,
+   "buy": 78.38,
+   "sell": 78.38,
    "source": "open.er-api (référence)"
   },
   "XDR": {
-   "buy": 186.01,
-   "sell": 186.01,
+   "buy": 186.46,
+   "sell": 186.46,
    "source": "open.er-api (référence)"
   },
   "XOF": {
@@ -802,8 +802,8 @@
    "source": "open.er-api (référence)"
   },
   "XPF": {
-   "buy": 1.25,
-   "sell": 1.25,
+   "buy": 1.26,
+   "sell": 1.26,
    "source": "open.er-api (référence)"
   },
   "YER": {
@@ -812,23 +812,23 @@
    "source": "open.er-api (référence)"
   },
   "ZAR": {
-   "buy": 7.91,
-   "sell": 7.91,
+   "buy": 7.92,
+   "sell": 7.92,
    "source": "open.er-api (référence)"
   },
   "ZMW": {
-   "buy": 6.41,
-   "sell": 6.41,
+   "buy": 6.36,
+   "sell": 6.36,
    "source": "open.er-api (référence)"
   },
   "ZWG": {
-   "buy": 5.31,
-   "sell": 5.31,
+   "buy": 5.33,
+   "sell": 5.33,
    "source": "open.er-api (référence)"
   },
   "ZWL": {
-   "buy": 5.31,
-   "sell": 5.31,
+   "buy": 5.33,
+   "sell": 5.33,
    "source": "open.er-api (référence)"
   }
  },
